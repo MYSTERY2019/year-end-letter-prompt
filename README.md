@@ -2,7 +2,11 @@
 
 > 一段写给 AI 的 prompt：贴进去，它自己翻完你这一年的全部记录，然后给你写一封年终信。
 
+**中文** | [English](README.en.md)
+
 ![年终总结 prompt](assets/year-end-prompt-card.png)
+
+> English version: [`prompt-en.md`](prompt-en.md) · [`README.en.md`](README.en.md) · [English share card](assets/year-end-prompt-card-en.png)
 
 ## 这是什么
 
@@ -102,17 +106,24 @@ A：MIT 许可，随意使用、修改、转发。也欢迎提 Issue 分享你�
 
 ```
 .
-├── README.md
-├── prompt.md          # 要贴给 AI 的完整 prompt
+├── README.md                  # 中文说明（本文件）
+├── README.en.md               # English README
+├── prompt.md                  # 要贴给 AI 的完整 prompt（中文）
+├── prompt-en.md               # 要贴给 AI 的完整 prompt（English）
 ├── assets/
-│   └── year-end-prompt-card.png   # 分享用的长图
-├── LICENSE            # MIT
+│   ├── year-end-prompt-card.png     # 分享用长图（中文）
+│   └── year-end-prompt-card-en.png  # 分享用长图（English）
+├── LICENSE                    # MIT
 └── .gitignore
 ```
 
 ## English (short)
 
-A single, fully-automatic prompt for your local AI agent: paste it in, and it will find your year's conversation logs, memory files and notes by itself, read everything in chunks with evidence notes, and write you a candid year-end letter — what it saw, what to fix, and where to go deeper. Designed for agent tools that can read local session data (DeepSeek Harness, Hermes, Claude Code, Codex, Cursor, etc.). The prompt is in Chinese.
+A single, fully-automatic prompt for your local AI agent: paste it in, and it will find your year's conversation logs, memory files and notes by itself, read everything in chunks with evidence notes, and write you a candid year-end letter — what it saw, what to fix, and where to go deeper. Designed for agent tools that can read local session data (DeepSeek Harness, Hermes, Claude Code, Codex, Cursor, etc.).
+
+- English prompt: [`prompt-en.md`](prompt-en.md)
+- Full English README: [`README.en.md`](README.en.md)
+- English share card: [`assets/year-end-prompt-card-en.png`](assets/year-end-prompt-card-en.png)
 
 ## License
 
